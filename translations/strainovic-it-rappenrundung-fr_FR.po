@@ -54,8 +54,8 @@ msgid ""
 "Using KLARA or AbaNinja? My connectors create every order there as an "
 "invoice automatically, with the same rounded total: %1$s, %2$s."
 msgstr ""
-"Vous utilisez KLARA ou AbaNinja ? Mes connecteurs y créent automatiquement "
-"chaque commande comme facture, avec le même total arrondi : %1$s, %2$s."
+"Vous utilisez KLARA ou AbaNinja ? Mes connecteurs y créent automatiquement "
+"chaque commande comme facture, avec le même total arrondi : %1$s, %2$s."
 
 #: src/Connectoren.php:61
 msgid "KLARA shop connector"

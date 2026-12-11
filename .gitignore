@@ -3,3 +3,10 @@ vendor/
 *.zip
 .phpunit.result.cache
 .phpunit.result.cache
+# Video: Quellen, Sprecher-MP3 und fertige Dateien im Git, Aufnahmen, Musik und Build lokal
+node_modules/
+video/aufnahme/clips/
+video/material/
+video/build/
+__pycache__/
+video/.venv/

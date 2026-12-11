@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-10-14 21:00+0200\n"
+"Last-Translator: Goran Strainovic\n"
+"Language-Team: Italian\n"
+"Project-Id-Version: Strainovic IT Rappenrundung Stable Readme\n"
+
+msgid "Rounds the WooCommerce cart and order total to 5 Swiss centimes (0.05 CHF) with a visible, VAT-free rounding line."
+msgstr "Arrotonda il totale del carrello e dell’ordine WooCommerce a 5 centesimi svizzeri (0.05 CHF), con una riga di arrotondamento visibile e senza IVA."
+
+msgid "Strainovic IT Rappenrundung"
+msgstr "Strainovic IT Rappenrundung"
+
+msgid "Directly before the total, after the VAT: in the classic cart and checkout, in order emails, on the thank-you page, in My Account and in invoice plugins that use the WooCommerce order totals. In the cart and checkout blocks WooCommerce sets the order itself and shows the line next to the other fees."
+msgstr "Subito prima del totale, dopo l’IVA: nel carrello e nel pagamento classici, nelle e-mail degli ordini, nella pagina di ringraziamento, in Il mio account e nei plugin di fatturazione che usano i totali degli ordini WooCommerce. Nei blocchi Carrello e Pagamento, WooCommerce stabilisce l’ordine e mostra la riga accanto agli altri costi."
+
+msgid "It is better to remove it, but it does no harm. Snippets on the filter woocommerce_calculated_total only round the total shown in the cart; the block checkout creates the order without them. The plugin calculates the rounding from the order lines, so the order is rounded either way."
+msgstr "È preferibile rimuoverlo, ma non causa problemi. Gli snippet sul filtro woocommerce_calculated_total arrotondano solo il totale mostrato nel carrello; il blocco Pagamento crea l’ordine senza questo arrotondamento. Il plugin calcola l’arrotondamento dalle righe dell’ordine, quindi l’ordine viene arrotondato in entrambi i casi."
+
+msgid "In the language of the site, as soon as the translation for it is available on translate.wordpress.org; otherwise in English (\"Rounding to 5 cents\"). If you enter your own label, for example \"Rundung auf 5 Rappen\", that label is used in every language."
+msgstr "Nella lingua del sito, non appena la traduzione è disponibile su translate.wordpress.org; altrimenti in inglese («Rounding to 5 cents»). Se inserisci un’etichetta personalizzata, ad esempio «Rundung auf 5 Rappen», viene usata in tutte le lingue."
+
+msgid "Yes, the whole order total is rounded, regardless of the payment method."
+msgstr "Sì, viene arrotondato il totale dell’ordine, indipendentemente dal metodo di pagamento."
+
+msgid "The rounding is applied to the cart and checkout. Orders created or recalculated manually in the admin are not rounded."
+msgstr "L’arrotondamento si applica al carrello e al pagamento. Gli ordini creati o ricalcolati manualmente nell’amministrazione non vengono arrotondati."
+
+msgid "No. The plugin adds it as a non-taxable fee, the VAT of the order is calculated before rounding and is not changed."
+msgstr "No. Il plugin aggiunge la differenza come costo non imponibile. L’IVA dell’ordine viene calcolata prima dell’arrotondamento e non cambia."
+
+msgid "I already use a rounding snippet. Do I need to remove it?"
+msgstr "Uso già uno snippet di arrotondamento. Devo rimuoverlo?"
+
+msgid "Where does the rounding line appear?"
+msgstr "Dove appare la riga di arrotondamento?"
+
+msgid "In which language is the rounding line shown?"
+msgstr "In quale lingua viene mostrata la riga di arrotondamento?"
+
+msgid "Does it round for card payments too?"
+msgstr "Arrotonda anche i pagamenti con carta?"
+
+msgid "What about orders created in the admin?"
+msgstr "Cosa succede agli ordini creati nell’amministrazione?"
+
+msgid "Is the rounding difference subject to VAT?"
+msgstr "La differenza di arrotondamento è soggetta a IVA?"
+
+msgid "Optional: change the label of the rounding line under WooCommerce → Settings → General → Currency options."
+msgstr "Facoltativo: modifica l’etichetta della riga di arrotondamento in WooCommerce → Impostazioni → Generale → Opzioni valuta."
+
+msgid "Activate it under Plugins. WooCommerce must be active and the shop currency must be CHF."
+msgstr "Attiva il plugin in Plugin. WooCommerce deve essere attivo e la valuta del negozio deve essere CHF."
+
+msgid "Upload the plugin folder to <code>/wp-content/plugins/</code> or install it from the plugin directory."
+msgstr "Carica la cartella del plugin in <code>/wp-content/plugins/</code> oppure installalo dalla directory dei plugin."
+
+msgid "The rounded total only helps if it also arrives in the accounting software. For shops that use KLARA or AbaNinja there are paid connectors from the same developer that create every order there as an invoice, with the same rounded total: <a href=\"https://www.strainovic-it.ch/en/klara-shop-connector/\">KLARA shop connector</a> and <a href=\"https://www.strainovic-it.ch/en/abaninja-shop-connector/\">AbaNinja shop connector</a>. The links are also shown on the Plugins page and below the label setting. The plugin itself does not contact any external service."
+msgstr "Il totale arrotondato è utile solo se arriva anche nel software di contabilità. Per i negozi che usano KLARA o AbaNinja, lo stesso sviluppatore offre connettori a pagamento che creano ogni ordine come fattura con lo stesso totale arrotondato: <a href=\"https://www.strainovic-it.ch/en/klara-shop-connector/\">connettore per negozi KLARA (in inglese)</a> e <a href=\"https://www.strainovic-it.ch/en/abaninja-shop-connector/\">connettore per negozi AbaNinja (in inglese)</a>. I link appaiono anche nella pagina Plugin e sotto l’impostazione dell’etichetta. Il plugin non contatta alcun servizio esterno."
+
+msgid "This plugin adds the difference as its own line \"Rounding to 5 cents\" (for example -0.02 or +0.02):"
+msgstr "Questo plugin aggiunge la differenza come riga separata «Arrotondamento a 5 centesimi» (ad esempio -0.02 o +0.02):"
+
+msgid "Swiss invoices and cash payments are rounded to 5 centimes (Rappen). WooCommerce calculates to the centime, so totals like CHF 29.93 end up in orders, invoices and the accounting software."
+msgstr "Le fatture e i pagamenti in contanti svizzeri vengono arrotondati a 5 centesimi (Rappen). WooCommerce calcola al centesimo, quindi totali come CHF 29.93 finiscono negli ordini, nelle fatture e nel software di contabilità."
+
+msgid "Ready for translation; translations come from translate.wordpress.org, and the label of the line can be set in any language"
+msgstr "Pronto per la traduzione; le traduzioni provengono da translate.wordpress.org e l’etichetta della riga può essere impostata in qualsiasi lingua"
+
+msgid "The label of the line can be changed under WooCommerce → Settings → General → Currency options"
+msgstr "L’etichetta della riga può essere modificata in WooCommerce → Impostazioni → Generale → Opzioni valuta"
+
+msgid "Only active when the shop currency is CHF"
+msgstr "Attivo solo quando la valuta del negozio è CHF"
+
+msgid "The rounding line is saved in the order like any fee, so invoices, exports and accounting connectors see the same total"
+msgstr "La riga di arrotondamento viene salvata nell’ordine come ogni altro costo, così fatture, esportazioni e connettori contabili ricevono lo stesso totale"
+
+msgid "Correct with coupons, shipping and fees from other plugins: the total is checked after every calculation"
+msgstr "Corretto con codici promozionali, spedizione e costi di altri plugin: il totale viene verificato dopo ogni calcolo"
+
+msgid "The rounding line has no VAT, the VAT of your products and shipping stays exactly as calculated"
+msgstr "La riga di arrotondamento è senza IVA; l’IVA dei prodotti e della spedizione rimane esattamente come calcolata"
+
+msgid "Works in the classic checkout and in the Cart and Checkout blocks"
+msgstr "Funziona nel pagamento classico e nei blocchi Carrello e Pagamento"
+
+msgid "Accounting connectors"
+msgstr "Connettori contabili"
+
+msgid "Classic cart and checkout: the rounding line now comes directly before the total, after the VAT, as in the order and on the invoice."
+msgstr "Carrello e pagamento classici: la riga di arrotondamento appare subito prima del totale, dopo l’IVA, come nell’ordine e sulla fattura."
+
+msgid "Donation link on the plugins page and on the plugin page in the directory."
+msgstr "Link per le donazioni nella pagina Plugin e nella pagina del plugin nella directory."
+
+msgid "First release: total rounded to 0.05 CHF with a VAT-free rounding line, classic and block checkout."
+msgstr "Prima versione: totale arrotondato a 0.05 CHF con una riga di arrotondamento senza IVA, pagamento classico e a blocchi."
+
+msgid "English source texts with German (de_DE, de_CH), French and Italian translations. The default label of the rounding line follows the language of the site, also when the German default of 0.1.0 was saved."
+msgstr "Testi originali inglesi con traduzioni tedesche (de_DE, de_CH), francesi e italiane. L’etichetta predefinita della riga di arrotondamento segue la lingua del sito, anche quando è stato salvato il valore predefinito tedesco della versione 0.1.0."
+
+msgid "Links to the KLARA and AbaNinja shop connectors on the Plugins page and below the label setting, in the language of the admin."
+msgstr "Link ai connettori per negozi KLARA e AbaNinja nella pagina Plugin e sotto l’impostazione dell’etichetta, nella lingua dell’amministrazione."
+
+msgid "Block checkout: the rounding line is also added when another snippet or plugin already rounds the displayed total with the filter woocommerce_calculated_total. Before, the order was created with the unrounded amount."
+msgstr "Blocco Pagamento: la riga di arrotondamento viene aggiunta anche quando un altro snippet o plugin arrotonda già il totale visualizzato con il filtro woocommerce_calculated_total. In precedenza l’ordine veniva creato con l’importo non arrotondato."
+
+msgid "New name \"Strainovic IT Rappenrundung\", plugin folder and text domain strainovic-it-rappenrundung. Coming from 0.3.x (folder \"rappenrundung\"): install 0.4.0, then deactivate and delete the old plugin; the label setting is kept. While both are active, only one of them rounds."
+msgstr "Nuovo nome «Strainovic IT Rappenrundung», cartella del plugin e dominio di traduzione strainovic-it-rappenrundung. Dalla versione 0.3.x (cartella «rappenrundung»): installa la versione 0.4.0, poi disattiva ed elimina il vecchio plugin; l’etichetta impostata viene conservata. Quando sono attivi entrambi, solo uno applica l’arrotondamento."
+
+msgid "The rounding line now comes directly before the order total in order emails, on the thank-you page, in My Account and in invoice plugins that use the WooCommerce order totals, as usual on Swiss invoices. The sidebar of the Checkout block keeps the order WooCommerce sets. Applies to orders placed with 0.4.1 or later."
+msgstr "La riga di arrotondamento appare subito prima del totale dell’ordine nelle e-mail degli ordini, nella pagina di ringraziamento, in Il mio account e nei plugin di fatturazione che usano i totali degli ordini WooCommerce, come sulle fatture svizzere. La barra laterale del blocco Pagamento mantiene l’ordine stabilito da WooCommerce. Si applica agli ordini effettuati con la versione 0.4.1 o successiva."
+
+msgid "Translations are no longer bundled; WordPress loads them from translate.wordpress.org. Until the German, French and Italian translations are available there, the default label is English; a label entered in the settings is not affected."
+msgstr "Le traduzioni non sono più incluse; WordPress le carica da translate.wordpress.org. Finché le traduzioni tedesche, francesi e italiane non sono disponibili, l’etichetta predefinita è inglese; un’etichetta inserita nelle impostazioni non viene modificata."
+

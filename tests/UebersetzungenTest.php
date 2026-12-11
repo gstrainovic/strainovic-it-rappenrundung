@@ -61,6 +61,38 @@ final class UebersetzungenTest extends TestCase
         }
     }
 
+    /** de_DE ist auf translate.wordpress.org der informelle Zweig (du), «Sie» gehört nur nach de_DE formal und de_CH. */
+    public function testDeutschlandDeutschDuzt(): void
+    {
+        foreach (self::po(self::ORDNER . '/' . self::SLUG . '-de_DE.po') as $msgid => $uebersetzung) {
+            self::assertDoesNotMatchRegularExpression('/\b(Sie|Ihr|Ihre|Ihren|Ihrem|Ihrer|Ihres)\b/u', $uebersetzung, "de_DE siezt in «{$msgid}»");
+        }
+    }
+
+    /**
+     * Style Guide der Polyglots: Pluginnamen werden nie übersetzt. Der Eintrag «Plugin Name of the plugin» bleibt
+     * englisch, und jeder Satz, der den Namen nennt, nennt ihn unverändert.
+     */
+    #[DataProvider('sprachen')]
+    public function testPluginnameBleibtUnuebersetzt(string $sprache): void
+    {
+        $kopf = (string) file_get_contents(__DIR__ . '/../plugin/' . self::SLUG . '/' . self::SLUG . '.php');
+        self::assertMatchesRegularExpression('/^ \* Plugin Name:\s+(.+)$/m', $kopf);
+        preg_match('/^ \* Plugin Name:\s+(.+)$/m', $kopf, $m);
+        $name = trim($m[1]);
+        $po = self::po(self::ORDNER . '/' . self::SLUG . "-$sprache.po");
+
+        self::assertSame($name, $po[$name] ?? null, "$sprache: Pluginname übersetzt");
+        foreach ($po as $id => $text) {
+            // voll und ohne «Strainovic IT»
+            foreach ([$name, (string) preg_replace('/^Strainovic (IT )?/', '', $name)] as $n) {
+                if (str_contains($id, $n)) {
+                    self::assertStringContainsString($n, $text, "$sprache: «{$n}» übersetzt in «{$id}»");
+                }
+            }
+        }
+    }
+
     /** Texte in gettext-Aufrufen des Quellcodes, damit eine veraltete .pot auffällt. @return list<string> */
     private static function quelltexte(): array
     {

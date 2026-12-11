@@ -1,0 +1,42 @@
+unveraendert = ["/wp-content/plugins/"]
+
+[[ausnahme]]
+regel = "glossar:No"
+msgid = "No. The plugin adds it as a non-taxable fee, the VAT of the order is calculated before rounding and is not changed."
+grund = "«No» als eigenständige Antwort wird «Non», nicht das Pronomen «aucun»."
+
+[[ausnahme]]
+regel = "epicenePunctuation"
+msgid = "In which language is the rounding line shown?"
+grund = "«apparaît-elle» ist eine grammatische Frageinversion, keine inklusive Doppelform."
+
+[[ausnahme]]
+regel = "epicenePunctuation"
+msgid = "Where does the rounding line appear?"
+grund = "«est-elle» ist eine grammatische Frageinversion, keine inklusive Doppelform."
+
+[[ausnahme]]
+regel = "epicenePunctuation"
+msgid = "Is the rounding difference subject to VAT?"
+grund = "«est-elle» ist eine grammatische Frageinversion, keine inklusive Doppelform."
+
+[[ausnahme]]
+regel = "glossar:subject"
+msgid = "Is the rounding difference subject to VAT?"
+grund = "«subject to VAT» bedeutet mehrwertsteuerpflichtig, nicht «objet»."
+
+[[ausnahme]]
+regel = "glossar:later"
+msgid = "The rounding line now comes directly before the order total in order emails, on the thank-you page, in My Account and in invoice plugins that use the WooCommerce order totals, as usual on Swiss invoices. The sidebar of the Checkout block keeps the order WooCommerce sets. Applies to orders placed with 0.4.1 or later."
+grund = "«0.4.1 or later» bezeichnet spätere Versionen, nicht den Zeitpunkt «ultérieurement»."
+
+[[ausnahme]]
+regel = "glossar:No"
+msgid = "Translations are no longer bundled; WordPress loads them from translate.wordpress.org. Until the German, French and Italian translations are available there, the default label is English; a label entered in the settings is not affected."
+grund = "«no longer» wird im Französischen «ne ... plus», nicht «aucun»."
+
+[[ausnahme]]
+regel = "glossar:bundle"
+msgid = "Translations are no longer bundled; WordPress loads them from translate.wordpress.org. Until the German, French and Italian translations are available there, the default label is English; a label entered in the settings is not affected."
+grund = "«bundled» bedeutet hier mitgelieferte Übersetzungsdateien, kein Paket «lot»."
+

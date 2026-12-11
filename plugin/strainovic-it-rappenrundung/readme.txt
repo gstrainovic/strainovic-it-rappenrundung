@@ -1,9 +1,9 @@
 === Strainovic IT Rappenrundung ===
 Contributors: gstrainovic
 Donate link: https://www.strainovic-it.ch/spenden/
-Tags: woocommerce, switzerland, chf, rounding, checkout
+Tags: rappen, schweiz, chf, mwst, woocommerce
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Stable tag: 0.4.4
 License: GPLv2 or later

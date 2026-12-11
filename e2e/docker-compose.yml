@@ -8,7 +8,8 @@ services:
     image: wordpress:php8.3-apache
     depends_on: [db]
     ports: ["8093:80"]
-    environment: { WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp }
+    # WP_MEMORY_LIMIT: WooCommerce 11.3 braucht in WP-CLI mehr als die 128 MB des PHP-Bilds
+    environment: { WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp, WORDPRESS_CONFIG_EXTRA: "define('WP_MEMORY_LIMIT', '512M');" }
     volumes:
       - wp:/var/www/html
       - ../plugin/strainovic-it-rappenrundung:/var/www/html/wp-content/plugins/strainovic-it-rappenrundung:ro
@@ -17,7 +18,7 @@ services:
     image: wordpress:cli-php8.3
     depends_on: [wp]
     user: "33:33"
-    environment: { WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp, HOME: /tmp }
+    environment: { WORDPRESS_DB_HOST: db, WORDPRESS_DB_USER: wp, WORDPRESS_DB_PASSWORD: wp, WORDPRESS_DB_NAME: wp, HOME: /tmp, WORDPRESS_CONFIG_EXTRA: "define('WP_MEMORY_LIMIT', '512M');" }
     volumes:
       - wp:/var/www/html
       - ../plugin/strainovic-it-rappenrundung:/var/www/html/wp-content/plugins/strainovic-it-rappenrundung:ro

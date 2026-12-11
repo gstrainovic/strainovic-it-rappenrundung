@@ -1,0 +1,123 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-10-14 21:00+0200\n"
+"Last-Translator: Goran Strainovic\n"
+"Language-Team: French\n"
+"Project-Id-Version: Strainovic IT Rappenrundung Stable Readme\n"
+
+msgid "Rounds the WooCommerce cart and order total to 5 Swiss centimes (0.05 CHF) with a visible, VAT-free rounding line."
+msgstr "Arrondit le total du panier et de la commande WooCommerce à 5 centimes suisses (0,05 CHF), avec une ligne d’arrondi visible et sans TVA."
+
+msgid "Strainovic IT Rappenrundung"
+msgstr "Strainovic IT Rappenrundung"
+
+msgid "Directly before the total, after the VAT: in the classic cart and checkout, in order emails, on the thank-you page, in My Account and in invoice plugins that use the WooCommerce order totals. In the cart and checkout blocks WooCommerce sets the order itself and shows the line next to the other fees."
+msgstr "Directement avant le total, après la TVA : dans le panier et la commande classiques, dans les e-mails de commande, sur la page de remerciement, dans Mon compte et dans les extensions de facturation qui utilisent les totaux de commande WooCommerce. Dans les blocs Panier et Commande, WooCommerce définit lui-même l’ordre et affiche la ligne à côté des autres frais."
+
+msgid "It is better to remove it, but it does no harm. Snippets on the filter woocommerce_calculated_total only round the total shown in the cart; the block checkout creates the order without them. The plugin calculates the rounding from the order lines, so the order is rounded either way."
+msgstr "Il est préférable de le retirer, mais il ne cause aucun problème. Les extraits de code utilisant le filtre woocommerce_calculated_total arrondissent uniquement le total affiché dans le panier ; le bloc Commande crée la commande sans cet arrondi. L’extension calcule l’arrondi à partir des lignes de commande, afin que la commande soit arrondie dans les deux cas."
+
+msgid "In the language of the site, as soon as the translation for it is available on translate.wordpress.org; otherwise in English (\"Rounding to 5 cents\"). If you enter your own label, for example \"Rundung auf 5 Rappen\", that label is used in every language."
+msgstr "Dans la langue du site, dès que la traduction est disponible sur translate.wordpress.org ; sinon en anglais : « Rounding to 5 cents ». Si vous saisissez votre propre libellé, par exemple « Rundung auf 5 Rappen », ce libellé est utilisé dans toutes les langues."
+
+msgid "Yes, the whole order total is rounded, regardless of the payment method."
+msgstr "Oui, le total de la commande est arrondi, quel que soit le moyen de paiement."
+
+msgid "The rounding is applied to the cart and checkout. Orders created or recalculated manually in the admin are not rounded."
+msgstr "L’arrondi s’applique au panier et à la commande. Les commandes créées ou recalculées manuellement dans l’administration ne sont pas arrondies."
+
+msgid "No. The plugin adds it as a non-taxable fee, the VAT of the order is calculated before rounding and is not changed."
+msgstr "Non. L’extension ajoute la différence comme des frais non imposables. La TVA de la commande est calculée avant l’arrondi et n’est pas modifiée."
+
+msgid "I already use a rounding snippet. Do I need to remove it?"
+msgstr "J’utilise déjà un extrait de code pour arrondir. Dois-je le retirer ?"
+
+msgid "Where does the rounding line appear?"
+msgstr "Où la ligne d’arrondi apparaît-elle ?"
+
+msgid "In which language is the rounding line shown?"
+msgstr "Dans quelle langue la ligne d’arrondi est-elle affichée ?"
+
+msgid "Does it round for card payments too?"
+msgstr "Les paiements par carte sont-ils également arrondis ?"
+
+msgid "What about orders created in the admin?"
+msgstr "Qu’en est-il des commandes créées dans l’administration ?"
+
+msgid "Is the rounding difference subject to VAT?"
+msgstr "La différence d’arrondi est-elle soumise à la TVA ?"
+
+msgid "Optional: change the label of the rounding line under WooCommerce → Settings → General → Currency options."
+msgstr "Facultatif : modifiez le libellé de la ligne d’arrondi dans WooCommerce → Réglages → Général → Options de devise."
+
+msgid "Activate it under Plugins. WooCommerce must be active and the shop currency must be CHF."
+msgstr "Activez l’extension dans Extensions. WooCommerce doit être actif et la devise de la boutique doit être le CHF."
+
+msgid "Upload the plugin folder to <code>/wp-content/plugins/</code> or install it from the plugin directory."
+msgstr "Téléversez le dossier de l’extension dans <code>/wp-content/plugins/</code> ou installez-la depuis le répertoire des extensions."
+
+msgid "The rounded total only helps if it also arrives in the accounting software. For shops that use KLARA or AbaNinja there are paid connectors from the same developer that create every order there as an invoice, with the same rounded total: <a href=\"https://www.strainovic-it.ch/en/klara-shop-connector/\">KLARA shop connector</a> and <a href=\"https://www.strainovic-it.ch/en/abaninja-shop-connector/\">AbaNinja shop connector</a>. The links are also shown on the Plugins page and below the label setting. The plugin itself does not contact any external service."
+msgstr "Le total arrondi apporte une aide uniquement s’il parvient également au logiciel de comptabilité. Pour les boutiques qui utilisent KLARA ou AbaNinja, le même développeur propose des connecteurs payants qui créent chaque commande sous forme de facture avec le même total arrondi : <a href=\"https://www.strainovic-it.ch/en/klara-shop-connector/\">connecteur de boutique KLARA (en anglais)</a> et <a href=\"https://www.strainovic-it.ch/en/abaninja-shop-connector/\">connecteur de boutique AbaNinja (en anglais)</a>. Ces liens apparaissent également sur la page Extensions et sous le réglage du libellé. L’extension elle-même ne contacte aucun service externe."
+
+msgid "This plugin adds the difference as its own line \"Rounding to 5 cents\" (for example -0.02 or +0.02):"
+msgstr "Cette extension ajoute la différence comme une ligne distincte « Arrondi à 5 centimes » (par exemple -0,02 ou + 0,02) :"
+
+msgid "Swiss invoices and cash payments are rounded to 5 centimes (Rappen). WooCommerce calculates to the centime, so totals like CHF 29.93 end up in orders, invoices and the accounting software."
+msgstr "Les factures et les paiements en espèces suisses sont arrondis à 5 centimes (Rappen). WooCommerce calcule au centime près : des totaux tels que CHF 29.93 se retrouvent donc dans les commandes, les factures et le logiciel de comptabilité."
+
+msgid "Ready for translation; translations come from translate.wordpress.org, and the label of the line can be set in any language"
+msgstr "Prête à être traduite ; les traductions proviennent de translate.wordpress.org et le libellé de la ligne peut être défini dans n’importe quelle langue."
+
+msgid "The label of the line can be changed under WooCommerce → Settings → General → Currency options"
+msgstr "Le libellé de la ligne peut être modifié dans WooCommerce → Réglages → Général → Options de devise."
+
+msgid "Only active when the shop currency is CHF"
+msgstr "Active uniquement lorsque la devise de la boutique est le CHF."
+
+msgid "The rounding line is saved in the order like any fee, so invoices, exports and accounting connectors see the same total"
+msgstr "La ligne d’arrondi est enregistrée dans la commande comme tous les frais, afin que les factures, les exports et les connecteurs comptables reçoivent le même total."
+
+msgid "Correct with coupons, shipping and fees from other plugins: the total is checked after every calculation"
+msgstr "Fonctionne avec un code promo, la livraison et les frais d’autres extensions : le total est vérifié après chaque calcul."
+
+msgid "The rounding line has no VAT, the VAT of your products and shipping stays exactly as calculated"
+msgstr "La ligne d’arrondi ne comporte aucune TVA ; la TVA des produits et de la livraison reste exactement telle qu’elle a été calculée."
+
+msgid "Works in the classic checkout and in the Cart and Checkout blocks"
+msgstr "Fonctionne dans la commande classique ainsi que dans les blocs Panier et Commande."
+
+msgid "Accounting connectors"
+msgstr "Connecteurs comptables"
+
+msgid "Classic cart and checkout: the rounding line now comes directly before the total, after the VAT, as in the order and on the invoice."
+msgstr "Panier et commande classiques : la ligne d’arrondi apparaît désormais directement avant le total, après la TVA, comme dans la commande et sur la facture."
+
+msgid "Donation link on the plugins page and on the plugin page in the directory."
+msgstr "Lien de don sur la page Extensions et sur la page de l’extension dans le répertoire."
+
+msgid "First release: total rounded to 0.05 CHF with a VAT-free rounding line, classic and block checkout."
+msgstr "Première version : total arrondi à 0,05 CHF avec une ligne d’arrondi sans TVA, commande classique et bloc Commande."
+
+msgid "English source texts with German (de_DE, de_CH), French and Italian translations. The default label of the rounding line follows the language of the site, also when the German default of 0.1.0 was saved."
+msgstr "Textes sources anglais avec traductions allemandes (de_DE, de_CH), françaises et italiennes. Le libellé par défaut de la ligne d’arrondi suit la langue du site, même si le libellé allemand par défaut de la version 0.1.0 a été enregistré."
+
+msgid "Links to the KLARA and AbaNinja shop connectors on the Plugins page and below the label setting, in the language of the admin."
+msgstr "Liens vers les connecteurs de boutique KLARA et AbaNinja sur la page Extensions et sous le réglage du libellé, dans la langue de l’administration."
+
+msgid "Block checkout: the rounding line is also added when another snippet or plugin already rounds the displayed total with the filter woocommerce_calculated_total. Before, the order was created with the unrounded amount."
+msgstr "Bloc Commande : la ligne d’arrondi est ajoutée même si un extrait de code ou une autre extension arrondit déjà le total affiché avec le filtre woocommerce_calculated_total. Auparavant, la commande était créée avec le montant non arrondi."
+
+msgid "New name \"Strainovic IT Rappenrundung\", plugin folder and text domain strainovic-it-rappenrundung. Coming from 0.3.x (folder \"rappenrundung\"): install 0.4.0, then deactivate and delete the old plugin; the label setting is kept. While both are active, only one of them rounds."
+msgstr "Nouveau nom « Strainovic IT Rappenrundung », dossier de l’extension et text domain strainovic-it-rappenrundung. Depuis la version 0.3.x avec le dossier « rappenrundung » : installez la version 0.4.0, puis désactivez et supprimez l’ancienne extension ; le réglage du libellé est conservé. Lorsque les deux sont actives, l’arrondi est appliqué uniquement par l’une des deux."
+
+msgid "The rounding line now comes directly before the order total in order emails, on the thank-you page, in My Account and in invoice plugins that use the WooCommerce order totals, as usual on Swiss invoices. The sidebar of the Checkout block keeps the order WooCommerce sets. Applies to orders placed with 0.4.1 or later."
+msgstr "La ligne d’arrondi apparaît désormais directement avant le total de la commande dans les e-mails de commande, sur la page de remerciement, dans Mon compte et dans les extensions de facturation qui utilisent les totaux de commande WooCommerce, comme sur les factures suisses. La colonne latérale du bloc Commande conserve l’ordre défini par WooCommerce. S’applique aux commandes passées avec la version 0.4.1 ou ultérieure."
+
+msgid "Translations are no longer bundled; WordPress loads them from translate.wordpress.org. Until the German, French and Italian translations are available there, the default label is English; a label entered in the settings is not affected."
+msgstr "Les traductions ne sont plus incluses ; WordPress les charge depuis translate.wordpress.org. Tant que les traductions allemandes, françaises et italiennes n’y sont pas disponibles, le libellé par défaut est anglais ; un libellé saisi dans les réglages n’est pas affecté."
+
